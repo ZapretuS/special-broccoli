@@ -1,0 +1,47 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SteamPhish/1.0.0": {
+        "dependencies": {
+          "Costura.Fody": "6.1.0",
+          "Fody": "6.9.3"
+        },
+        "runtime": {
+          "SteamPhish.dll": {}
+        }
+      },
+      "Costura.Fody/6.1.0": {
+        "dependencies": {
+          "Fody": "6.9.3"
+        }
+      },
+      "Fody/6.9.3": {}
+    }
+  },
+  "libraries": {
+    "SteamPhish/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Costura.Fody/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-11W5jOuFqZreNfzYK4MDMBgJlVGyOgcKxKvaxnrBByABXsLEjug5P288pdk8kFOv7dw9BQI0o00FvqfZY/o8Jg==",
+      "path": "costura.fody/6.1.0",
+      "hashPath": "costura.fody.6.1.0.nupkg.sha512"
+    },
+    "Fody/6.9.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1CUGgFdyECDKgi5HaUBhdv6k+VG9Iy4OCforGfHyar3xQXAJypZkzymgKtWj/4SPd6nSG0Qi7NH71qHrDSZLaA==",
+      "path": "fody/6.9.3",
+      "hashPath": "fody.6.9.3.nupkg.sha512"
+    }
+  }
+}
